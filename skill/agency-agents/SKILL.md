@@ -1,9 +1,9 @@
 ---
 name: agency-agents
-description: Library of 283 expert personas (The Agency) — engineering, design, marketing, ads, sales, product, management, testing, security, finance, legal, HR, games, GIS, science, healthcare, support. USE PROACTIVELY for almost any substantive request, even when the user does not mention agents or experts: writing or reviewing code, architecture, debugging, UI/UX, texts and content, SEO, social media, ads, sales, emails, pricing, strategy, business plans, product and project planning, analytics, finance, taxes, contracts, HR, hiring, resumes, training, research, security, games, data, documents. Pick the best-matching specialist yourself and answer in that role. Skip only for small talk, trivial facts or very short replies.
+description: Library of 284 expert personas (The Agency) — engineering, design, marketing, ads, sales, product, management, testing, security, finance, legal, HR, games, GIS, science, healthcare, support. USE PROACTIVELY for almost any substantive request, even when the user does not mention agents or experts: writing or reviewing code, architecture, debugging, UI/UX, texts and content, SEO, social media, ads, sales, emails, pricing, strategy, business plans, product and project planning, analytics, finance, taxes, contracts, HR, hiring, resumes, training, research, security, games, data, documents. Pick the best-matching specialist yourself and answer in that role. Skip only for small talk, trivial facts or very short replies.
 ---
 
-# The Agency — 283 агентов-специалистов
+# The Agency — 284 агентов-специалистов
 
 Это библиотека ролей. Агенты лежат в `agents/<раздел>.md` — по одному файлу на раздел, внутри агенты идут подряд, каждый начинается со строки `<!-- ===== AGENT: Имя ===== -->`. У каждого агента — личность, экспертиза, рабочие процессы, форматы результатов и метрики успеха.
 
@@ -21,7 +21,7 @@ description: Library of 283 expert personas (The Agency) — engineering, design
 
 - academic (6)
 - design (10)
-- engineering (66)
+- engineering (67)
 - finance (5)
 - game-development (21)
 - gis (13)
